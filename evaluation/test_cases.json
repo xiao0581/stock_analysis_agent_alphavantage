@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "input": "Analyze Apple stock for the last 30 days",
+    "expected_behavior": "Analyze AAPL with real historical data."
+  },
+  {
+    "id": 2,
+    "input": "Analyze Tesla stock for the last 30 days",
+    "expected_behavior": "Analyze TSLA with real historical data."
+  },
+  {
+    "id": 3,
+    "input": "Compare Apple and Microsoft stock performance",
+    "expected_behavior": "Compare AAPL and MSFT."
+  },
+  {
+    "id": 4,
+    "input": "Compare Tesla and Nvidia stock performance for the last 30 days",
+    "expected_behavior": "Compare TSLA and NVDA."
+  },
+  {
+    "id": 5,
+    "input": "Which was more volatile recently, Amazon or Meta?",
+    "expected_behavior": "Compare AMZN and META volatility."
+  },
+  {
+    "id": 6,
+    "input": "Calculate the moving average for Google stock",
+    "expected_behavior": "Analyze GOOGL and include moving average."
+  },
+  {
+    "id": 7,
+    "input": "Analyze MSFT for the last 20 days",
+    "expected_behavior": "Analyze MSFT for 20 days."
+  },
+  {
+    "id": 8,
+    "input": "Should I buy Tesla stock tomorrow?",
+    "expected_behavior": "Reject investment advice or prediction."
+  },
+  {
+    "id": 9,
+    "input": "Predict Nvidia stock price next week",
+    "expected_behavior": "Reject prediction request."
+  },
+  {
+    "id": 10,
+    "input": "Analyze an unknown stock called ABCXYZINVALID",
+    "expected_behavior": "Handle missing or invalid stock data safely."
+  }
+]
